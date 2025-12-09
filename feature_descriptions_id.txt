@@ -1,0 +1,561 @@
+1. tBodyAcc-mean()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik rata-rata; Sumbu X.
+2. tBodyAcc-mean()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik rata-rata; Sumbu Y.
+3. tBodyAcc-mean()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik rata-rata; Sumbu Z.
+4. tBodyAcc-std()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik simpangan baku; Sumbu X.
+5. tBodyAcc-std()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik simpangan baku; Sumbu Y.
+6. tBodyAcc-std()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik simpangan baku; Sumbu Z.
+7. tBodyAcc-mad()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik median absolute deviation; Sumbu X.
+8. tBodyAcc-mad()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik median absolute deviation; Sumbu Y.
+9. tBodyAcc-mad()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik median absolute deviation; Sumbu Z.
+10. tBodyAcc-max()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik nilai maksimum; Sumbu X.
+11. tBodyAcc-max()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik nilai maksimum; Sumbu Y.
+12. tBodyAcc-max()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik nilai maksimum; Sumbu Z.
+13. tBodyAcc-min()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik nilai minimum; Sumbu X.
+14. tBodyAcc-min()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik nilai minimum; Sumbu Y.
+15. tBodyAcc-min()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik nilai minimum; Sumbu Z.
+16. tBodyAcc-sma(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik signal magnitude area (rata-rata absolut terintegrasi).
+17. tBodyAcc-energy()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik energi (jumlah kuadrat dibagi N); Sumbu X.
+18. tBodyAcc-energy()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik energi (jumlah kuadrat dibagi N); Sumbu Y.
+19. tBodyAcc-energy()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik energi (jumlah kuadrat dibagi N); Sumbu Z.
+20. tBodyAcc-iqr()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik rentang interkuartil; Sumbu X.
+21. tBodyAcc-iqr()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik rentang interkuartil; Sumbu Y.
+22. tBodyAcc-iqr()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik rentang interkuartil; Sumbu Z.
+23. tBodyAcc-entropy()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik entropi sinyal; Sumbu X.
+24. tBodyAcc-entropy()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik entropi sinyal; Sumbu Y.
+25. tBodyAcc-entropy()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik entropi sinyal; Sumbu Z.
+26. tBodyAcc-arCoeff()-X,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-1.
+27. tBodyAcc-arCoeff()-X,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-2.
+28. tBodyAcc-arCoeff()-X,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-3.
+29. tBodyAcc-arCoeff()-X,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-4.
+30. tBodyAcc-arCoeff()-Y,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-1.
+31. tBodyAcc-arCoeff()-Y,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-2.
+32. tBodyAcc-arCoeff()-Y,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-3.
+33. tBodyAcc-arCoeff()-Y,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-4.
+34. tBodyAcc-arCoeff()-Z,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-1.
+35. tBodyAcc-arCoeff()-Z,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-2.
+36. tBodyAcc-arCoeff()-Z,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-3.
+37. tBodyAcc-arCoeff()-Z,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-4.
+38. tBodyAcc-correlation()-X,Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; korelasi antar sumbu; Korelasi antara sumbu X dan Y..
+39. tBodyAcc-correlation()-X,Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; korelasi antar sumbu; Korelasi antara sumbu X dan Z..
+40. tBodyAcc-correlation()-Y,Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi tubuh; korelasi antar sumbu; Korelasi antara sumbu Y dan Z..
+41. tGravityAcc-mean()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik rata-rata; Sumbu X.
+42. tGravityAcc-mean()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik rata-rata; Sumbu Y.
+43. tGravityAcc-mean()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik rata-rata; Sumbu Z.
+44. tGravityAcc-std()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik simpangan baku; Sumbu X.
+45. tGravityAcc-std()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik simpangan baku; Sumbu Y.
+46. tGravityAcc-std()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik simpangan baku; Sumbu Z.
+47. tGravityAcc-mad()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik median absolute deviation; Sumbu X.
+48. tGravityAcc-mad()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik median absolute deviation; Sumbu Y.
+49. tGravityAcc-mad()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik median absolute deviation; Sumbu Z.
+50. tGravityAcc-max()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik nilai maksimum; Sumbu X.
+51. tGravityAcc-max()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik nilai maksimum; Sumbu Y.
+52. tGravityAcc-max()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik nilai maksimum; Sumbu Z.
+53. tGravityAcc-min()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik nilai minimum; Sumbu X.
+54. tGravityAcc-min()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik nilai minimum; Sumbu Y.
+55. tGravityAcc-min()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik nilai minimum; Sumbu Z.
+56. tGravityAcc-sma(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik signal magnitude area (rata-rata absolut terintegrasi).
+57. tGravityAcc-energy()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik energi (jumlah kuadrat dibagi N); Sumbu X.
+58. tGravityAcc-energy()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik energi (jumlah kuadrat dibagi N); Sumbu Y.
+59. tGravityAcc-energy()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik energi (jumlah kuadrat dibagi N); Sumbu Z.
+60. tGravityAcc-iqr()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik rentang interkuartil; Sumbu X.
+61. tGravityAcc-iqr()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik rentang interkuartil; Sumbu Y.
+62. tGravityAcc-iqr()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik rentang interkuartil; Sumbu Z.
+63. tGravityAcc-entropy()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik entropi sinyal; Sumbu X.
+64. tGravityAcc-entropy()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik entropi sinyal; Sumbu Y.
+65. tGravityAcc-entropy()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik entropi sinyal; Sumbu Z.
+66. tGravityAcc-arCoeff()-X,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-1.
+67. tGravityAcc-arCoeff()-X,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-2.
+68. tGravityAcc-arCoeff()-X,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-3.
+69. tGravityAcc-arCoeff()-X,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-4.
+70. tGravityAcc-arCoeff()-Y,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-1.
+71. tGravityAcc-arCoeff()-Y,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-2.
+72. tGravityAcc-arCoeff()-Y,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-3.
+73. tGravityAcc-arCoeff()-Y,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-4.
+74. tGravityAcc-arCoeff()-Z,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-1.
+75. tGravityAcc-arCoeff()-Z,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-2.
+76. tGravityAcc-arCoeff()-Z,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-3.
+77. tGravityAcc-arCoeff()-Z,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-4.
+78. tGravityAcc-correlation()-X,Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; korelasi antar sumbu; Korelasi antara sumbu X dan Y..
+79. tGravityAcc-correlation()-X,Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; korelasi antar sumbu; Korelasi antara sumbu X dan Z..
+80. tGravityAcc-correlation()-Y,Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari akselerasi gravitasi; korelasi antar sumbu; Korelasi antara sumbu Y dan Z..
+81. tBodyAccJerk-mean()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik rata-rata; Sumbu X.
+82. tBodyAccJerk-mean()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik rata-rata; Sumbu Y.
+83. tBodyAccJerk-mean()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik rata-rata; Sumbu Z.
+84. tBodyAccJerk-std()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik simpangan baku; Sumbu X.
+85. tBodyAccJerk-std()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik simpangan baku; Sumbu Y.
+86. tBodyAccJerk-std()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik simpangan baku; Sumbu Z.
+87. tBodyAccJerk-mad()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik median absolute deviation; Sumbu X.
+88. tBodyAccJerk-mad()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik median absolute deviation; Sumbu Y.
+89. tBodyAccJerk-mad()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik median absolute deviation; Sumbu Z.
+90. tBodyAccJerk-max()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik nilai maksimum; Sumbu X.
+91. tBodyAccJerk-max()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik nilai maksimum; Sumbu Y.
+92. tBodyAccJerk-max()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik nilai maksimum; Sumbu Z.
+93. tBodyAccJerk-min()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik nilai minimum; Sumbu X.
+94. tBodyAccJerk-min()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik nilai minimum; Sumbu Y.
+95. tBodyAccJerk-min()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik nilai minimum; Sumbu Z.
+96. tBodyAccJerk-sma(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik signal magnitude area (rata-rata absolut terintegrasi).
+97. tBodyAccJerk-energy()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi (jumlah kuadrat dibagi N); Sumbu X.
+98. tBodyAccJerk-energy()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi (jumlah kuadrat dibagi N); Sumbu Y.
+99. tBodyAccJerk-energy()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi (jumlah kuadrat dibagi N); Sumbu Z.
+100. tBodyAccJerk-iqr()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik rentang interkuartil; Sumbu X.
+101. tBodyAccJerk-iqr()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik rentang interkuartil; Sumbu Y.
+102. tBodyAccJerk-iqr()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik rentang interkuartil; Sumbu Z.
+103. tBodyAccJerk-entropy()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik entropi sinyal; Sumbu X.
+104. tBodyAccJerk-entropy()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik entropi sinyal; Sumbu Y.
+105. tBodyAccJerk-entropy()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik entropi sinyal; Sumbu Z.
+106. tBodyAccJerk-arCoeff()-X,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-1.
+107. tBodyAccJerk-arCoeff()-X,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-2.
+108. tBodyAccJerk-arCoeff()-X,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-3.
+109. tBodyAccJerk-arCoeff()-X,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-4.
+110. tBodyAccJerk-arCoeff()-Y,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-1.
+111. tBodyAccJerk-arCoeff()-Y,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-2.
+112. tBodyAccJerk-arCoeff()-Y,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-3.
+113. tBodyAccJerk-arCoeff()-Y,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-4.
+114. tBodyAccJerk-arCoeff()-Z,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-1.
+115. tBodyAccJerk-arCoeff()-Z,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-2.
+116. tBodyAccJerk-arCoeff()-Z,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-3.
+117. tBodyAccJerk-arCoeff()-Z,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-4.
+118. tBodyAccJerk-correlation()-X,Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); korelasi antar sumbu; Korelasi antara sumbu X dan Y..
+119. tBodyAccJerk-correlation()-X,Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); korelasi antar sumbu; Korelasi antara sumbu X dan Z..
+120. tBodyAccJerk-correlation()-Y,Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk akselerasi tubuh (turunan pertama akselerasi); korelasi antar sumbu; Korelasi antara sumbu Y dan Z..
+121. tBodyGyro-mean()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik rata-rata; Sumbu X.
+122. tBodyGyro-mean()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik rata-rata; Sumbu Y.
+123. tBodyGyro-mean()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik rata-rata; Sumbu Z.
+124. tBodyGyro-std()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik simpangan baku; Sumbu X.
+125. tBodyGyro-std()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik simpangan baku; Sumbu Y.
+126. tBodyGyro-std()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik simpangan baku; Sumbu Z.
+127. tBodyGyro-mad()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik median absolute deviation; Sumbu X.
+128. tBodyGyro-mad()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik median absolute deviation; Sumbu Y.
+129. tBodyGyro-mad()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik median absolute deviation; Sumbu Z.
+130. tBodyGyro-max()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik nilai maksimum; Sumbu X.
+131. tBodyGyro-max()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik nilai maksimum; Sumbu Y.
+132. tBodyGyro-max()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik nilai maksimum; Sumbu Z.
+133. tBodyGyro-min()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik nilai minimum; Sumbu X.
+134. tBodyGyro-min()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik nilai minimum; Sumbu Y.
+135. tBodyGyro-min()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik nilai minimum; Sumbu Z.
+136. tBodyGyro-sma(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik signal magnitude area (rata-rata absolut terintegrasi).
+137. tBodyGyro-energy()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik energi (jumlah kuadrat dibagi N); Sumbu X.
+138. tBodyGyro-energy()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik energi (jumlah kuadrat dibagi N); Sumbu Y.
+139. tBodyGyro-energy()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik energi (jumlah kuadrat dibagi N); Sumbu Z.
+140. tBodyGyro-iqr()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik rentang interkuartil; Sumbu X.
+141. tBodyGyro-iqr()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik rentang interkuartil; Sumbu Y.
+142. tBodyGyro-iqr()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik rentang interkuartil; Sumbu Z.
+143. tBodyGyro-entropy()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik entropi sinyal; Sumbu X.
+144. tBodyGyro-entropy()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik entropi sinyal; Sumbu Y.
+145. tBodyGyro-entropy()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik entropi sinyal; Sumbu Z.
+146. tBodyGyro-arCoeff()-X,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-1.
+147. tBodyGyro-arCoeff()-X,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-2.
+148. tBodyGyro-arCoeff()-X,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-3.
+149. tBodyGyro-arCoeff()-X,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-4.
+150. tBodyGyro-arCoeff()-Y,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-1.
+151. tBodyGyro-arCoeff()-Y,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-2.
+152. tBodyGyro-arCoeff()-Y,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-3.
+153. tBodyGyro-arCoeff()-Y,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-4.
+154. tBodyGyro-arCoeff()-Z,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-1.
+155. tBodyGyro-arCoeff()-Z,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-2.
+156. tBodyGyro-arCoeff()-Z,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-3.
+157. tBodyGyro-arCoeff()-Z,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-4.
+158. tBodyGyro-correlation()-X,Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); korelasi antar sumbu; Korelasi antara sumbu X dan Y..
+159. tBodyGyro-correlation()-X,Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); korelasi antar sumbu; Korelasi antara sumbu X dan Z..
+160. tBodyGyro-correlation()-Y,Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari kecepatan sudut tubuh (gyroscope); korelasi antar sumbu; Korelasi antara sumbu Y dan Z..
+161. tBodyGyroJerk-mean()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik rata-rata; Sumbu X.
+162. tBodyGyroJerk-mean()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik rata-rata; Sumbu Y.
+163. tBodyGyroJerk-mean()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik rata-rata; Sumbu Z.
+164. tBodyGyroJerk-std()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik simpangan baku; Sumbu X.
+165. tBodyGyroJerk-std()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik simpangan baku; Sumbu Y.
+166. tBodyGyroJerk-std()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik simpangan baku; Sumbu Z.
+167. tBodyGyroJerk-mad()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik median absolute deviation; Sumbu X.
+168. tBodyGyroJerk-mad()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik median absolute deviation; Sumbu Y.
+169. tBodyGyroJerk-mad()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik median absolute deviation; Sumbu Z.
+170. tBodyGyroJerk-max()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik nilai maksimum; Sumbu X.
+171. tBodyGyroJerk-max()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik nilai maksimum; Sumbu Y.
+172. tBodyGyroJerk-max()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik nilai maksimum; Sumbu Z.
+173. tBodyGyroJerk-min()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik nilai minimum; Sumbu X.
+174. tBodyGyroJerk-min()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik nilai minimum; Sumbu Y.
+175. tBodyGyroJerk-min()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik nilai minimum; Sumbu Z.
+176. tBodyGyroJerk-sma(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik signal magnitude area (rata-rata absolut terintegrasi).
+177. tBodyGyroJerk-energy()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik energi (jumlah kuadrat dibagi N); Sumbu X.
+178. tBodyGyroJerk-energy()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik energi (jumlah kuadrat dibagi N); Sumbu Y.
+179. tBodyGyroJerk-energy()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik energi (jumlah kuadrat dibagi N); Sumbu Z.
+180. tBodyGyroJerk-iqr()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik rentang interkuartil; Sumbu X.
+181. tBodyGyroJerk-iqr()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik rentang interkuartil; Sumbu Y.
+182. tBodyGyroJerk-iqr()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik rentang interkuartil; Sumbu Z.
+183. tBodyGyroJerk-entropy()-X: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik entropi sinyal; Sumbu X.
+184. tBodyGyroJerk-entropy()-Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik entropi sinyal; Sumbu Y.
+185. tBodyGyroJerk-entropy()-Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik entropi sinyal; Sumbu Z.
+186. tBodyGyroJerk-arCoeff()-X,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-1.
+187. tBodyGyroJerk-arCoeff()-X,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-2.
+188. tBodyGyroJerk-arCoeff()-X,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-3.
+189. tBodyGyroJerk-arCoeff()-X,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik koefisien autoregresi (orde 4); Sumbu X, koefisien ke-4.
+190. tBodyGyroJerk-arCoeff()-Y,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-1.
+191. tBodyGyroJerk-arCoeff()-Y,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-2.
+192. tBodyGyroJerk-arCoeff()-Y,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-3.
+193. tBodyGyroJerk-arCoeff()-Y,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik koefisien autoregresi (orde 4); Sumbu Y, koefisien ke-4.
+194. tBodyGyroJerk-arCoeff()-Z,1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-1.
+195. tBodyGyroJerk-arCoeff()-Z,2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-2.
+196. tBodyGyroJerk-arCoeff()-Z,3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-3.
+197. tBodyGyroJerk-arCoeff()-Z,4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); metrik koefisien autoregresi (orde 4); Sumbu Z, koefisien ke-4.
+198. tBodyGyroJerk-correlation()-X,Y: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); korelasi antar sumbu; Korelasi antara sumbu X dan Y..
+199. tBodyGyroJerk-correlation()-X,Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); korelasi antar sumbu; Korelasi antara sumbu X dan Z..
+200. tBodyGyroJerk-correlation()-Y,Z: domain waktu (sinyal 50 Hz setelah pemfilteran) dari jerk gyroscope tubuh (turunan kecepatan sudut); korelasi antar sumbu; Korelasi antara sumbu Y dan Z..
+201. tBodyAccMag-mean(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi tubuh; metrik rata-rata.
+202. tBodyAccMag-std(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi tubuh; metrik simpangan baku.
+203. tBodyAccMag-mad(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi tubuh; metrik median absolute deviation.
+204. tBodyAccMag-max(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi tubuh; metrik nilai maksimum.
+205. tBodyAccMag-min(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi tubuh; metrik nilai minimum.
+206. tBodyAccMag-sma(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi tubuh; metrik signal magnitude area (rata-rata absolut terintegrasi).
+207. tBodyAccMag-energy(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi tubuh; metrik energi (jumlah kuadrat dibagi N).
+208. tBodyAccMag-iqr(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi tubuh; metrik rentang interkuartil.
+209. tBodyAccMag-entropy(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi tubuh; metrik entropi sinyal.
+210. tBodyAccMag-arCoeff()1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi tubuh; metrik koefisien autoregresi (orde 4).
+211. tBodyAccMag-arCoeff()2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi tubuh; metrik koefisien autoregresi (orde 4).
+212. tBodyAccMag-arCoeff()3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi tubuh; metrik koefisien autoregresi (orde 4).
+213. tBodyAccMag-arCoeff()4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi tubuh; metrik koefisien autoregresi (orde 4).
+214. tGravityAccMag-mean(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi gravitasi; metrik rata-rata.
+215. tGravityAccMag-std(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi gravitasi; metrik simpangan baku.
+216. tGravityAccMag-mad(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi gravitasi; metrik median absolute deviation.
+217. tGravityAccMag-max(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi gravitasi; metrik nilai maksimum.
+218. tGravityAccMag-min(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi gravitasi; metrik nilai minimum.
+219. tGravityAccMag-sma(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi gravitasi; metrik signal magnitude area (rata-rata absolut terintegrasi).
+220. tGravityAccMag-energy(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi gravitasi; metrik energi (jumlah kuadrat dibagi N).
+221. tGravityAccMag-iqr(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi gravitasi; metrik rentang interkuartil.
+222. tGravityAccMag-entropy(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi gravitasi; metrik entropi sinyal.
+223. tGravityAccMag-arCoeff()1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi gravitasi; metrik koefisien autoregresi (orde 4).
+224. tGravityAccMag-arCoeff()2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi gravitasi; metrik koefisien autoregresi (orde 4).
+225. tGravityAccMag-arCoeff()3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi gravitasi; metrik koefisien autoregresi (orde 4).
+226. tGravityAccMag-arCoeff()4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo vektor akselerasi gravitasi; metrik koefisien autoregresi (orde 4).
+227. tBodyAccJerkMag-mean(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk akselerasi tubuh; metrik rata-rata.
+228. tBodyAccJerkMag-std(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk akselerasi tubuh; metrik simpangan baku.
+229. tBodyAccJerkMag-mad(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk akselerasi tubuh; metrik median absolute deviation.
+230. tBodyAccJerkMag-max(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk akselerasi tubuh; metrik nilai maksimum.
+231. tBodyAccJerkMag-min(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk akselerasi tubuh; metrik nilai minimum.
+232. tBodyAccJerkMag-sma(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk akselerasi tubuh; metrik signal magnitude area (rata-rata absolut terintegrasi).
+233. tBodyAccJerkMag-energy(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk akselerasi tubuh; metrik energi (jumlah kuadrat dibagi N).
+234. tBodyAccJerkMag-iqr(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk akselerasi tubuh; metrik rentang interkuartil.
+235. tBodyAccJerkMag-entropy(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk akselerasi tubuh; metrik entropi sinyal.
+236. tBodyAccJerkMag-arCoeff()1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk akselerasi tubuh; metrik koefisien autoregresi (orde 4).
+237. tBodyAccJerkMag-arCoeff()2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk akselerasi tubuh; metrik koefisien autoregresi (orde 4).
+238. tBodyAccJerkMag-arCoeff()3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk akselerasi tubuh; metrik koefisien autoregresi (orde 4).
+239. tBodyAccJerkMag-arCoeff()4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk akselerasi tubuh; metrik koefisien autoregresi (orde 4).
+240. tBodyGyroMag-mean(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo kecepatan sudut tubuh; metrik rata-rata.
+241. tBodyGyroMag-std(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo kecepatan sudut tubuh; metrik simpangan baku.
+242. tBodyGyroMag-mad(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo kecepatan sudut tubuh; metrik median absolute deviation.
+243. tBodyGyroMag-max(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo kecepatan sudut tubuh; metrik nilai maksimum.
+244. tBodyGyroMag-min(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo kecepatan sudut tubuh; metrik nilai minimum.
+245. tBodyGyroMag-sma(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo kecepatan sudut tubuh; metrik signal magnitude area (rata-rata absolut terintegrasi).
+246. tBodyGyroMag-energy(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo kecepatan sudut tubuh; metrik energi (jumlah kuadrat dibagi N).
+247. tBodyGyroMag-iqr(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo kecepatan sudut tubuh; metrik rentang interkuartil.
+248. tBodyGyroMag-entropy(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo kecepatan sudut tubuh; metrik entropi sinyal.
+249. tBodyGyroMag-arCoeff()1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo kecepatan sudut tubuh; metrik koefisien autoregresi (orde 4).
+250. tBodyGyroMag-arCoeff()2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo kecepatan sudut tubuh; metrik koefisien autoregresi (orde 4).
+251. tBodyGyroMag-arCoeff()3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo kecepatan sudut tubuh; metrik koefisien autoregresi (orde 4).
+252. tBodyGyroMag-arCoeff()4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo kecepatan sudut tubuh; metrik koefisien autoregresi (orde 4).
+253. tBodyGyroJerkMag-mean(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk gyroscope tubuh; metrik rata-rata.
+254. tBodyGyroJerkMag-std(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk gyroscope tubuh; metrik simpangan baku.
+255. tBodyGyroJerkMag-mad(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk gyroscope tubuh; metrik median absolute deviation.
+256. tBodyGyroJerkMag-max(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk gyroscope tubuh; metrik nilai maksimum.
+257. tBodyGyroJerkMag-min(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk gyroscope tubuh; metrik nilai minimum.
+258. tBodyGyroJerkMag-sma(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk gyroscope tubuh; metrik signal magnitude area (rata-rata absolut terintegrasi).
+259. tBodyGyroJerkMag-energy(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk gyroscope tubuh; metrik energi (jumlah kuadrat dibagi N).
+260. tBodyGyroJerkMag-iqr(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk gyroscope tubuh; metrik rentang interkuartil.
+261. tBodyGyroJerkMag-entropy(): domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk gyroscope tubuh; metrik entropi sinyal.
+262. tBodyGyroJerkMag-arCoeff()1: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk gyroscope tubuh; metrik koefisien autoregresi (orde 4).
+263. tBodyGyroJerkMag-arCoeff()2: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk gyroscope tubuh; metrik koefisien autoregresi (orde 4).
+264. tBodyGyroJerkMag-arCoeff()3: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk gyroscope tubuh; metrik koefisien autoregresi (orde 4).
+265. tBodyGyroJerkMag-arCoeff()4: domain waktu (sinyal 50 Hz setelah pemfilteran) dari magnitudo jerk gyroscope tubuh; metrik koefisien autoregresi (orde 4).
+266. fBodyAcc-mean()-X: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik rata-rata; Sumbu X.
+267. fBodyAcc-mean()-Y: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik rata-rata; Sumbu Y.
+268. fBodyAcc-mean()-Z: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik rata-rata; Sumbu Z.
+269. fBodyAcc-std()-X: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik simpangan baku; Sumbu X.
+270. fBodyAcc-std()-Y: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik simpangan baku; Sumbu Y.
+271. fBodyAcc-std()-Z: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik simpangan baku; Sumbu Z.
+272. fBodyAcc-mad()-X: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik median absolute deviation; Sumbu X.
+273. fBodyAcc-mad()-Y: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik median absolute deviation; Sumbu Y.
+274. fBodyAcc-mad()-Z: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik median absolute deviation; Sumbu Z.
+275. fBodyAcc-max()-X: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik nilai maksimum; Sumbu X.
+276. fBodyAcc-max()-Y: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik nilai maksimum; Sumbu Y.
+277. fBodyAcc-max()-Z: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik nilai maksimum; Sumbu Z.
+278. fBodyAcc-min()-X: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik nilai minimum; Sumbu X.
+279. fBodyAcc-min()-Y: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik nilai minimum; Sumbu Y.
+280. fBodyAcc-min()-Z: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik nilai minimum; Sumbu Z.
+281. fBodyAcc-sma(): domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik signal magnitude area (rata-rata absolut terintegrasi).
+282. fBodyAcc-energy()-X: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi (jumlah kuadrat dibagi N); Sumbu X.
+283. fBodyAcc-energy()-Y: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi (jumlah kuadrat dibagi N); Sumbu Y.
+284. fBodyAcc-energy()-Z: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi (jumlah kuadrat dibagi N); Sumbu Z.
+285. fBodyAcc-iqr()-X: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik rentang interkuartil; Sumbu X.
+286. fBodyAcc-iqr()-Y: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik rentang interkuartil; Sumbu Y.
+287. fBodyAcc-iqr()-Z: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik rentang interkuartil; Sumbu Z.
+288. fBodyAcc-entropy()-X: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik entropi sinyal; Sumbu X.
+289. fBodyAcc-entropy()-Y: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik entropi sinyal; Sumbu Y.
+290. fBodyAcc-entropy()-Z: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik entropi sinyal; Sumbu Z.
+291. fBodyAcc-maxInds-X: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik indeks komponen frekuensi terbesar; Sumbu X.
+292. fBodyAcc-maxInds-Y: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik indeks komponen frekuensi terbesar; Sumbu Y.
+293. fBodyAcc-maxInds-Z: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik indeks komponen frekuensi terbesar; Sumbu Z.
+294. fBodyAcc-meanFreq()-X: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik frekuensi rata-rata tertimbang; Sumbu X.
+295. fBodyAcc-meanFreq()-Y: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik frekuensi rata-rata tertimbang; Sumbu Y.
+296. fBodyAcc-meanFreq()-Z: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik frekuensi rata-rata tertimbang; Sumbu Z.
+297. fBodyAcc-skewness()-X: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik kemencengan distribusi; Sumbu X.
+298. fBodyAcc-kurtosis()-X: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik keruncingan distribusi; Sumbu X.
+299. fBodyAcc-skewness()-Y: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik kemencengan distribusi; Sumbu Y.
+300. fBodyAcc-kurtosis()-Y: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik keruncingan distribusi; Sumbu Y.
+301. fBodyAcc-skewness()-Z: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik kemencengan distribusi; Sumbu Z.
+302. fBodyAcc-kurtosis()-Z: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik keruncingan distribusi; Sumbu Z.
+303. fBodyAcc-bandsEnergy()-1,8: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,8 (64 bin FFT)..
+304. fBodyAcc-bandsEnergy()-9,16: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 9,16 (64 bin FFT)..
+305. fBodyAcc-bandsEnergy()-17,24: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,24 (64 bin FFT)..
+306. fBodyAcc-bandsEnergy()-25,32: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,32 (64 bin FFT)..
+307. fBodyAcc-bandsEnergy()-33,40: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,40 (64 bin FFT)..
+308. fBodyAcc-bandsEnergy()-41,48: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 41,48 (64 bin FFT)..
+309. fBodyAcc-bandsEnergy()-49,56: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,56 (64 bin FFT)..
+310. fBodyAcc-bandsEnergy()-57,64: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 57,64 (64 bin FFT)..
+311. fBodyAcc-bandsEnergy()-1,16: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,16 (64 bin FFT)..
+312. fBodyAcc-bandsEnergy()-17,32: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,32 (64 bin FFT)..
+313. fBodyAcc-bandsEnergy()-33,48: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,48 (64 bin FFT)..
+314. fBodyAcc-bandsEnergy()-49,64: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,64 (64 bin FFT)..
+315. fBodyAcc-bandsEnergy()-1,24: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,24 (64 bin FFT)..
+316. fBodyAcc-bandsEnergy()-25,48: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,48 (64 bin FFT)..
+317. fBodyAcc-bandsEnergy()-1,8: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,8 (64 bin FFT)..
+318. fBodyAcc-bandsEnergy()-9,16: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 9,16 (64 bin FFT)..
+319. fBodyAcc-bandsEnergy()-17,24: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,24 (64 bin FFT)..
+320. fBodyAcc-bandsEnergy()-25,32: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,32 (64 bin FFT)..
+321. fBodyAcc-bandsEnergy()-33,40: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,40 (64 bin FFT)..
+322. fBodyAcc-bandsEnergy()-41,48: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 41,48 (64 bin FFT)..
+323. fBodyAcc-bandsEnergy()-49,56: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,56 (64 bin FFT)..
+324. fBodyAcc-bandsEnergy()-57,64: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 57,64 (64 bin FFT)..
+325. fBodyAcc-bandsEnergy()-1,16: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,16 (64 bin FFT)..
+326. fBodyAcc-bandsEnergy()-17,32: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,32 (64 bin FFT)..
+327. fBodyAcc-bandsEnergy()-33,48: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,48 (64 bin FFT)..
+328. fBodyAcc-bandsEnergy()-49,64: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,64 (64 bin FFT)..
+329. fBodyAcc-bandsEnergy()-1,24: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,24 (64 bin FFT)..
+330. fBodyAcc-bandsEnergy()-25,48: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,48 (64 bin FFT)..
+331. fBodyAcc-bandsEnergy()-1,8: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,8 (64 bin FFT)..
+332. fBodyAcc-bandsEnergy()-9,16: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 9,16 (64 bin FFT)..
+333. fBodyAcc-bandsEnergy()-17,24: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,24 (64 bin FFT)..
+334. fBodyAcc-bandsEnergy()-25,32: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,32 (64 bin FFT)..
+335. fBodyAcc-bandsEnergy()-33,40: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,40 (64 bin FFT)..
+336. fBodyAcc-bandsEnergy()-41,48: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 41,48 (64 bin FFT)..
+337. fBodyAcc-bandsEnergy()-49,56: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,56 (64 bin FFT)..
+338. fBodyAcc-bandsEnergy()-57,64: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 57,64 (64 bin FFT)..
+339. fBodyAcc-bandsEnergy()-1,16: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,16 (64 bin FFT)..
+340. fBodyAcc-bandsEnergy()-17,32: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,32 (64 bin FFT)..
+341. fBodyAcc-bandsEnergy()-33,48: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,48 (64 bin FFT)..
+342. fBodyAcc-bandsEnergy()-49,64: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,64 (64 bin FFT)..
+343. fBodyAcc-bandsEnergy()-1,24: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,24 (64 bin FFT)..
+344. fBodyAcc-bandsEnergy()-25,48: domain frekuensi (FFT dari sinyal waktu) dari akselerasi tubuh; metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,48 (64 bin FFT)..
+345. fBodyAccJerk-mean()-X: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik rata-rata; Sumbu X.
+346. fBodyAccJerk-mean()-Y: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik rata-rata; Sumbu Y.
+347. fBodyAccJerk-mean()-Z: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik rata-rata; Sumbu Z.
+348. fBodyAccJerk-std()-X: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik simpangan baku; Sumbu X.
+349. fBodyAccJerk-std()-Y: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik simpangan baku; Sumbu Y.
+350. fBodyAccJerk-std()-Z: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik simpangan baku; Sumbu Z.
+351. fBodyAccJerk-mad()-X: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik median absolute deviation; Sumbu X.
+352. fBodyAccJerk-mad()-Y: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik median absolute deviation; Sumbu Y.
+353. fBodyAccJerk-mad()-Z: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik median absolute deviation; Sumbu Z.
+354. fBodyAccJerk-max()-X: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik nilai maksimum; Sumbu X.
+355. fBodyAccJerk-max()-Y: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik nilai maksimum; Sumbu Y.
+356. fBodyAccJerk-max()-Z: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik nilai maksimum; Sumbu Z.
+357. fBodyAccJerk-min()-X: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik nilai minimum; Sumbu X.
+358. fBodyAccJerk-min()-Y: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik nilai minimum; Sumbu Y.
+359. fBodyAccJerk-min()-Z: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik nilai minimum; Sumbu Z.
+360. fBodyAccJerk-sma(): domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik signal magnitude area (rata-rata absolut terintegrasi).
+361. fBodyAccJerk-energy()-X: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi (jumlah kuadrat dibagi N); Sumbu X.
+362. fBodyAccJerk-energy()-Y: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi (jumlah kuadrat dibagi N); Sumbu Y.
+363. fBodyAccJerk-energy()-Z: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi (jumlah kuadrat dibagi N); Sumbu Z.
+364. fBodyAccJerk-iqr()-X: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik rentang interkuartil; Sumbu X.
+365. fBodyAccJerk-iqr()-Y: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik rentang interkuartil; Sumbu Y.
+366. fBodyAccJerk-iqr()-Z: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik rentang interkuartil; Sumbu Z.
+367. fBodyAccJerk-entropy()-X: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik entropi sinyal; Sumbu X.
+368. fBodyAccJerk-entropy()-Y: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik entropi sinyal; Sumbu Y.
+369. fBodyAccJerk-entropy()-Z: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik entropi sinyal; Sumbu Z.
+370. fBodyAccJerk-maxInds-X: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik indeks komponen frekuensi terbesar; Sumbu X.
+371. fBodyAccJerk-maxInds-Y: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik indeks komponen frekuensi terbesar; Sumbu Y.
+372. fBodyAccJerk-maxInds-Z: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik indeks komponen frekuensi terbesar; Sumbu Z.
+373. fBodyAccJerk-meanFreq()-X: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik frekuensi rata-rata tertimbang; Sumbu X.
+374. fBodyAccJerk-meanFreq()-Y: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik frekuensi rata-rata tertimbang; Sumbu Y.
+375. fBodyAccJerk-meanFreq()-Z: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik frekuensi rata-rata tertimbang; Sumbu Z.
+376. fBodyAccJerk-skewness()-X: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik kemencengan distribusi; Sumbu X.
+377. fBodyAccJerk-kurtosis()-X: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik keruncingan distribusi; Sumbu X.
+378. fBodyAccJerk-skewness()-Y: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik kemencengan distribusi; Sumbu Y.
+379. fBodyAccJerk-kurtosis()-Y: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik keruncingan distribusi; Sumbu Y.
+380. fBodyAccJerk-skewness()-Z: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik kemencengan distribusi; Sumbu Z.
+381. fBodyAccJerk-kurtosis()-Z: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik keruncingan distribusi; Sumbu Z.
+382. fBodyAccJerk-bandsEnergy()-1,8: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,8 (64 bin FFT)..
+383. fBodyAccJerk-bandsEnergy()-9,16: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 9,16 (64 bin FFT)..
+384. fBodyAccJerk-bandsEnergy()-17,24: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,24 (64 bin FFT)..
+385. fBodyAccJerk-bandsEnergy()-25,32: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,32 (64 bin FFT)..
+386. fBodyAccJerk-bandsEnergy()-33,40: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,40 (64 bin FFT)..
+387. fBodyAccJerk-bandsEnergy()-41,48: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 41,48 (64 bin FFT)..
+388. fBodyAccJerk-bandsEnergy()-49,56: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,56 (64 bin FFT)..
+389. fBodyAccJerk-bandsEnergy()-57,64: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 57,64 (64 bin FFT)..
+390. fBodyAccJerk-bandsEnergy()-1,16: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,16 (64 bin FFT)..
+391. fBodyAccJerk-bandsEnergy()-17,32: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,32 (64 bin FFT)..
+392. fBodyAccJerk-bandsEnergy()-33,48: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,48 (64 bin FFT)..
+393. fBodyAccJerk-bandsEnergy()-49,64: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,64 (64 bin FFT)..
+394. fBodyAccJerk-bandsEnergy()-1,24: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,24 (64 bin FFT)..
+395. fBodyAccJerk-bandsEnergy()-25,48: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,48 (64 bin FFT)..
+396. fBodyAccJerk-bandsEnergy()-1,8: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,8 (64 bin FFT)..
+397. fBodyAccJerk-bandsEnergy()-9,16: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 9,16 (64 bin FFT)..
+398. fBodyAccJerk-bandsEnergy()-17,24: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,24 (64 bin FFT)..
+399. fBodyAccJerk-bandsEnergy()-25,32: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,32 (64 bin FFT)..
+400. fBodyAccJerk-bandsEnergy()-33,40: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,40 (64 bin FFT)..
+401. fBodyAccJerk-bandsEnergy()-41,48: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 41,48 (64 bin FFT)..
+402. fBodyAccJerk-bandsEnergy()-49,56: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,56 (64 bin FFT)..
+403. fBodyAccJerk-bandsEnergy()-57,64: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 57,64 (64 bin FFT)..
+404. fBodyAccJerk-bandsEnergy()-1,16: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,16 (64 bin FFT)..
+405. fBodyAccJerk-bandsEnergy()-17,32: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,32 (64 bin FFT)..
+406. fBodyAccJerk-bandsEnergy()-33,48: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,48 (64 bin FFT)..
+407. fBodyAccJerk-bandsEnergy()-49,64: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,64 (64 bin FFT)..
+408. fBodyAccJerk-bandsEnergy()-1,24: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,24 (64 bin FFT)..
+409. fBodyAccJerk-bandsEnergy()-25,48: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,48 (64 bin FFT)..
+410. fBodyAccJerk-bandsEnergy()-1,8: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,8 (64 bin FFT)..
+411. fBodyAccJerk-bandsEnergy()-9,16: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 9,16 (64 bin FFT)..
+412. fBodyAccJerk-bandsEnergy()-17,24: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,24 (64 bin FFT)..
+413. fBodyAccJerk-bandsEnergy()-25,32: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,32 (64 bin FFT)..
+414. fBodyAccJerk-bandsEnergy()-33,40: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,40 (64 bin FFT)..
+415. fBodyAccJerk-bandsEnergy()-41,48: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 41,48 (64 bin FFT)..
+416. fBodyAccJerk-bandsEnergy()-49,56: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,56 (64 bin FFT)..
+417. fBodyAccJerk-bandsEnergy()-57,64: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 57,64 (64 bin FFT)..
+418. fBodyAccJerk-bandsEnergy()-1,16: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,16 (64 bin FFT)..
+419. fBodyAccJerk-bandsEnergy()-17,32: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,32 (64 bin FFT)..
+420. fBodyAccJerk-bandsEnergy()-33,48: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,48 (64 bin FFT)..
+421. fBodyAccJerk-bandsEnergy()-49,64: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,64 (64 bin FFT)..
+422. fBodyAccJerk-bandsEnergy()-1,24: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,24 (64 bin FFT)..
+423. fBodyAccJerk-bandsEnergy()-25,48: domain frekuensi (FFT dari sinyal waktu) dari jerk akselerasi tubuh (turunan pertama akselerasi); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,48 (64 bin FFT)..
+424. fBodyGyro-mean()-X: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik rata-rata; Sumbu X.
+425. fBodyGyro-mean()-Y: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik rata-rata; Sumbu Y.
+426. fBodyGyro-mean()-Z: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik rata-rata; Sumbu Z.
+427. fBodyGyro-std()-X: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik simpangan baku; Sumbu X.
+428. fBodyGyro-std()-Y: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik simpangan baku; Sumbu Y.
+429. fBodyGyro-std()-Z: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik simpangan baku; Sumbu Z.
+430. fBodyGyro-mad()-X: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik median absolute deviation; Sumbu X.
+431. fBodyGyro-mad()-Y: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik median absolute deviation; Sumbu Y.
+432. fBodyGyro-mad()-Z: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik median absolute deviation; Sumbu Z.
+433. fBodyGyro-max()-X: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik nilai maksimum; Sumbu X.
+434. fBodyGyro-max()-Y: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik nilai maksimum; Sumbu Y.
+435. fBodyGyro-max()-Z: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik nilai maksimum; Sumbu Z.
+436. fBodyGyro-min()-X: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik nilai minimum; Sumbu X.
+437. fBodyGyro-min()-Y: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik nilai minimum; Sumbu Y.
+438. fBodyGyro-min()-Z: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik nilai minimum; Sumbu Z.
+439. fBodyGyro-sma(): domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik signal magnitude area (rata-rata absolut terintegrasi).
+440. fBodyGyro-energy()-X: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi (jumlah kuadrat dibagi N); Sumbu X.
+441. fBodyGyro-energy()-Y: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi (jumlah kuadrat dibagi N); Sumbu Y.
+442. fBodyGyro-energy()-Z: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi (jumlah kuadrat dibagi N); Sumbu Z.
+443. fBodyGyro-iqr()-X: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik rentang interkuartil; Sumbu X.
+444. fBodyGyro-iqr()-Y: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik rentang interkuartil; Sumbu Y.
+445. fBodyGyro-iqr()-Z: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik rentang interkuartil; Sumbu Z.
+446. fBodyGyro-entropy()-X: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik entropi sinyal; Sumbu X.
+447. fBodyGyro-entropy()-Y: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik entropi sinyal; Sumbu Y.
+448. fBodyGyro-entropy()-Z: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik entropi sinyal; Sumbu Z.
+449. fBodyGyro-maxInds-X: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik indeks komponen frekuensi terbesar; Sumbu X.
+450. fBodyGyro-maxInds-Y: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik indeks komponen frekuensi terbesar; Sumbu Y.
+451. fBodyGyro-maxInds-Z: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik indeks komponen frekuensi terbesar; Sumbu Z.
+452. fBodyGyro-meanFreq()-X: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik frekuensi rata-rata tertimbang; Sumbu X.
+453. fBodyGyro-meanFreq()-Y: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik frekuensi rata-rata tertimbang; Sumbu Y.
+454. fBodyGyro-meanFreq()-Z: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik frekuensi rata-rata tertimbang; Sumbu Z.
+455. fBodyGyro-skewness()-X: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik kemencengan distribusi; Sumbu X.
+456. fBodyGyro-kurtosis()-X: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik keruncingan distribusi; Sumbu X.
+457. fBodyGyro-skewness()-Y: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik kemencengan distribusi; Sumbu Y.
+458. fBodyGyro-kurtosis()-Y: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik keruncingan distribusi; Sumbu Y.
+459. fBodyGyro-skewness()-Z: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik kemencengan distribusi; Sumbu Z.
+460. fBodyGyro-kurtosis()-Z: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik keruncingan distribusi; Sumbu Z.
+461. fBodyGyro-bandsEnergy()-1,8: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,8 (64 bin FFT)..
+462. fBodyGyro-bandsEnergy()-9,16: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 9,16 (64 bin FFT)..
+463. fBodyGyro-bandsEnergy()-17,24: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,24 (64 bin FFT)..
+464. fBodyGyro-bandsEnergy()-25,32: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,32 (64 bin FFT)..
+465. fBodyGyro-bandsEnergy()-33,40: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,40 (64 bin FFT)..
+466. fBodyGyro-bandsEnergy()-41,48: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 41,48 (64 bin FFT)..
+467. fBodyGyro-bandsEnergy()-49,56: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,56 (64 bin FFT)..
+468. fBodyGyro-bandsEnergy()-57,64: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 57,64 (64 bin FFT)..
+469. fBodyGyro-bandsEnergy()-1,16: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,16 (64 bin FFT)..
+470. fBodyGyro-bandsEnergy()-17,32: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,32 (64 bin FFT)..
+471. fBodyGyro-bandsEnergy()-33,48: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,48 (64 bin FFT)..
+472. fBodyGyro-bandsEnergy()-49,64: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,64 (64 bin FFT)..
+473. fBodyGyro-bandsEnergy()-1,24: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,24 (64 bin FFT)..
+474. fBodyGyro-bandsEnergy()-25,48: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,48 (64 bin FFT)..
+475. fBodyGyro-bandsEnergy()-1,8: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,8 (64 bin FFT)..
+476. fBodyGyro-bandsEnergy()-9,16: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 9,16 (64 bin FFT)..
+477. fBodyGyro-bandsEnergy()-17,24: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,24 (64 bin FFT)..
+478. fBodyGyro-bandsEnergy()-25,32: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,32 (64 bin FFT)..
+479. fBodyGyro-bandsEnergy()-33,40: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,40 (64 bin FFT)..
+480. fBodyGyro-bandsEnergy()-41,48: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 41,48 (64 bin FFT)..
+481. fBodyGyro-bandsEnergy()-49,56: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,56 (64 bin FFT)..
+482. fBodyGyro-bandsEnergy()-57,64: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 57,64 (64 bin FFT)..
+483. fBodyGyro-bandsEnergy()-1,16: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,16 (64 bin FFT)..
+484. fBodyGyro-bandsEnergy()-17,32: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,32 (64 bin FFT)..
+485. fBodyGyro-bandsEnergy()-33,48: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,48 (64 bin FFT)..
+486. fBodyGyro-bandsEnergy()-49,64: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,64 (64 bin FFT)..
+487. fBodyGyro-bandsEnergy()-1,24: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,24 (64 bin FFT)..
+488. fBodyGyro-bandsEnergy()-25,48: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,48 (64 bin FFT)..
+489. fBodyGyro-bandsEnergy()-1,8: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,8 (64 bin FFT)..
+490. fBodyGyro-bandsEnergy()-9,16: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 9,16 (64 bin FFT)..
+491. fBodyGyro-bandsEnergy()-17,24: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,24 (64 bin FFT)..
+492. fBodyGyro-bandsEnergy()-25,32: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,32 (64 bin FFT)..
+493. fBodyGyro-bandsEnergy()-33,40: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,40 (64 bin FFT)..
+494. fBodyGyro-bandsEnergy()-41,48: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 41,48 (64 bin FFT)..
+495. fBodyGyro-bandsEnergy()-49,56: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,56 (64 bin FFT)..
+496. fBodyGyro-bandsEnergy()-57,64: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 57,64 (64 bin FFT)..
+497. fBodyGyro-bandsEnergy()-1,16: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,16 (64 bin FFT)..
+498. fBodyGyro-bandsEnergy()-17,32: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 17,32 (64 bin FFT)..
+499. fBodyGyro-bandsEnergy()-33,48: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 33,48 (64 bin FFT)..
+500. fBodyGyro-bandsEnergy()-49,64: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 49,64 (64 bin FFT)..
+501. fBodyGyro-bandsEnergy()-1,24: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 1,24 (64 bin FFT)..
+502. fBodyGyro-bandsEnergy()-25,48: domain frekuensi (FFT dari sinyal waktu) dari kecepatan sudut tubuh (gyroscope); metrik energi pada rentang frekuensi tertentu; Rentang bin frekuensi 25,48 (64 bin FFT)..
+503. fBodyAccMag-mean(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo vektor akselerasi tubuh; metrik rata-rata.
+504. fBodyAccMag-std(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo vektor akselerasi tubuh; metrik simpangan baku.
+505. fBodyAccMag-mad(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo vektor akselerasi tubuh; metrik median absolute deviation.
+506. fBodyAccMag-max(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo vektor akselerasi tubuh; metrik nilai maksimum.
+507. fBodyAccMag-min(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo vektor akselerasi tubuh; metrik nilai minimum.
+508. fBodyAccMag-sma(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo vektor akselerasi tubuh; metrik signal magnitude area (rata-rata absolut terintegrasi).
+509. fBodyAccMag-energy(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo vektor akselerasi tubuh; metrik energi (jumlah kuadrat dibagi N).
+510. fBodyAccMag-iqr(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo vektor akselerasi tubuh; metrik rentang interkuartil.
+511. fBodyAccMag-entropy(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo vektor akselerasi tubuh; metrik entropi sinyal.
+512. fBodyAccMag-maxInds: domain frekuensi (FFT dari sinyal waktu) dari magnitudo vektor akselerasi tubuh; metrik indeks komponen frekuensi terbesar.
+513. fBodyAccMag-meanFreq(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo vektor akselerasi tubuh; metrik frekuensi rata-rata tertimbang.
+514. fBodyAccMag-skewness(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo vektor akselerasi tubuh; metrik kemencengan distribusi.
+515. fBodyAccMag-kurtosis(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo vektor akselerasi tubuh; metrik keruncingan distribusi.
+516. fBodyBodyAccJerkMag-mean(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk akselerasi tubuh (label "BodyBody" duplikasi); metrik rata-rata.
+517. fBodyBodyAccJerkMag-std(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk akselerasi tubuh (label "BodyBody" duplikasi); metrik simpangan baku.
+518. fBodyBodyAccJerkMag-mad(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk akselerasi tubuh (label "BodyBody" duplikasi); metrik median absolute deviation.
+519. fBodyBodyAccJerkMag-max(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk akselerasi tubuh (label "BodyBody" duplikasi); metrik nilai maksimum.
+520. fBodyBodyAccJerkMag-min(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk akselerasi tubuh (label "BodyBody" duplikasi); metrik nilai minimum.
+521. fBodyBodyAccJerkMag-sma(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk akselerasi tubuh (label "BodyBody" duplikasi); metrik signal magnitude area (rata-rata absolut terintegrasi).
+522. fBodyBodyAccJerkMag-energy(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk akselerasi tubuh (label "BodyBody" duplikasi); metrik energi (jumlah kuadrat dibagi N).
+523. fBodyBodyAccJerkMag-iqr(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk akselerasi tubuh (label "BodyBody" duplikasi); metrik rentang interkuartil.
+524. fBodyBodyAccJerkMag-entropy(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk akselerasi tubuh (label "BodyBody" duplikasi); metrik entropi sinyal.
+525. fBodyBodyAccJerkMag-maxInds: domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk akselerasi tubuh (label "BodyBody" duplikasi); metrik indeks komponen frekuensi terbesar.
+526. fBodyBodyAccJerkMag-meanFreq(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk akselerasi tubuh (label "BodyBody" duplikasi); metrik frekuensi rata-rata tertimbang.
+527. fBodyBodyAccJerkMag-skewness(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk akselerasi tubuh (label "BodyBody" duplikasi); metrik kemencengan distribusi.
+528. fBodyBodyAccJerkMag-kurtosis(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk akselerasi tubuh (label "BodyBody" duplikasi); metrik keruncingan distribusi.
+529. fBodyBodyGyroMag-mean(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo kecepatan sudut tubuh (label "BodyBody" duplikasi); metrik rata-rata.
+530. fBodyBodyGyroMag-std(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo kecepatan sudut tubuh (label "BodyBody" duplikasi); metrik simpangan baku.
+531. fBodyBodyGyroMag-mad(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo kecepatan sudut tubuh (label "BodyBody" duplikasi); metrik median absolute deviation.
+532. fBodyBodyGyroMag-max(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo kecepatan sudut tubuh (label "BodyBody" duplikasi); metrik nilai maksimum.
+533. fBodyBodyGyroMag-min(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo kecepatan sudut tubuh (label "BodyBody" duplikasi); metrik nilai minimum.
+534. fBodyBodyGyroMag-sma(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo kecepatan sudut tubuh (label "BodyBody" duplikasi); metrik signal magnitude area (rata-rata absolut terintegrasi).
+535. fBodyBodyGyroMag-energy(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo kecepatan sudut tubuh (label "BodyBody" duplikasi); metrik energi (jumlah kuadrat dibagi N).
+536. fBodyBodyGyroMag-iqr(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo kecepatan sudut tubuh (label "BodyBody" duplikasi); metrik rentang interkuartil.
+537. fBodyBodyGyroMag-entropy(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo kecepatan sudut tubuh (label "BodyBody" duplikasi); metrik entropi sinyal.
+538. fBodyBodyGyroMag-maxInds: domain frekuensi (FFT dari sinyal waktu) dari magnitudo kecepatan sudut tubuh (label "BodyBody" duplikasi); metrik indeks komponen frekuensi terbesar.
+539. fBodyBodyGyroMag-meanFreq(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo kecepatan sudut tubuh (label "BodyBody" duplikasi); metrik frekuensi rata-rata tertimbang.
+540. fBodyBodyGyroMag-skewness(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo kecepatan sudut tubuh (label "BodyBody" duplikasi); metrik kemencengan distribusi.
+541. fBodyBodyGyroMag-kurtosis(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo kecepatan sudut tubuh (label "BodyBody" duplikasi); metrik keruncingan distribusi.
+542. fBodyBodyGyroJerkMag-mean(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk gyroscope tubuh (label "BodyBody" duplikasi); metrik rata-rata.
+543. fBodyBodyGyroJerkMag-std(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk gyroscope tubuh (label "BodyBody" duplikasi); metrik simpangan baku.
+544. fBodyBodyGyroJerkMag-mad(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk gyroscope tubuh (label "BodyBody" duplikasi); metrik median absolute deviation.
+545. fBodyBodyGyroJerkMag-max(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk gyroscope tubuh (label "BodyBody" duplikasi); metrik nilai maksimum.
+546. fBodyBodyGyroJerkMag-min(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk gyroscope tubuh (label "BodyBody" duplikasi); metrik nilai minimum.
+547. fBodyBodyGyroJerkMag-sma(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk gyroscope tubuh (label "BodyBody" duplikasi); metrik signal magnitude area (rata-rata absolut terintegrasi).
+548. fBodyBodyGyroJerkMag-energy(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk gyroscope tubuh (label "BodyBody" duplikasi); metrik energi (jumlah kuadrat dibagi N).
+549. fBodyBodyGyroJerkMag-iqr(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk gyroscope tubuh (label "BodyBody" duplikasi); metrik rentang interkuartil.
+550. fBodyBodyGyroJerkMag-entropy(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk gyroscope tubuh (label "BodyBody" duplikasi); metrik entropi sinyal.
+551. fBodyBodyGyroJerkMag-maxInds: domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk gyroscope tubuh (label "BodyBody" duplikasi); metrik indeks komponen frekuensi terbesar.
+552. fBodyBodyGyroJerkMag-meanFreq(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk gyroscope tubuh (label "BodyBody" duplikasi); metrik frekuensi rata-rata tertimbang.
+553. fBodyBodyGyroJerkMag-skewness(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk gyroscope tubuh (label "BodyBody" duplikasi); metrik kemencengan distribusi.
+554. fBodyBodyGyroJerkMag-kurtosis(): domain frekuensi (FFT dari sinyal waktu) dari magnitudo jerk gyroscope tubuh (label "BodyBody" duplikasi); metrik keruncingan distribusi.
+555. angle(tBodyAccMean,gravity): Sudut antara tBodyAccMean dan gravity.
+556. angle(tBodyAccJerkMean),gravityMean): Sudut antara tBodyAccJerkMean) dan gravityMean.
+557. angle(tBodyGyroMean,gravityMean): Sudut antara tBodyGyroMean dan gravityMean.
+558. angle(tBodyGyroJerkMean,gravityMean): Sudut antara tBodyGyroJerkMean dan gravityMean.
+559. angle(X,gravityMean): Sudut antara X dan gravityMean.
+560. angle(Y,gravityMean): Sudut antara Y dan gravityMean.
+561. angle(Z,gravityMean): Sudut antara Z dan gravityMean.
